@@ -1,0 +1,19 @@
+ /* *{
+    margin: 0;
+} * */
+
+.one{
+    background-color: aqua;
+    padding-top: 30px;
+
+}
+#bd{
+     
+    padding-left: 30px;
+    padding-right: 30px;
+    margin: 30px 30px 30px 60px;
+}
+
+#db{
+    color: brown;
+}

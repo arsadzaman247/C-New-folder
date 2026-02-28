@@ -1,0 +1,18 @@
+*{
+   margin: 0;
+   padding: 0; 
+}
+
+.abc{
+    color: lightcoral;
+    font-size: larger;
+    font-style: italic;
+
+}
+
+#bcd {
+    color: aqua;
+    font-size: x-small;
+    font-style:initial;
+} 
+
